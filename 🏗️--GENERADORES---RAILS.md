@@ -1,5 +1,3 @@
-#### 3. GENERADORES
-
 Ya que hemos visto lo que puede hacer el generador **scaffold**, es oportuno conocer que Rails nos brinda otros generadores con los que se pueden generar los modelos, controloadores u otros de forma individual.
 Si colocamos el siguiente comando, podemos ver que otras cosas podemos generar:
 ```shell
@@ -55,6 +53,7 @@ Y obtendremos lo siguiente:
 
 ```
 
+#### 1. Generador de Controladores
 Por ejemplo, si necesitamos crear únicamente un controlador, sin vistas ni modelo, podremos utilizar el siguiente comando. Para definir el nombre de los controladores, siempre generarlos en **PLURAL**:
 
 ```ruby
@@ -82,7 +81,7 @@ Y automáticamente se generará el **controlador**, las rutas, las pruebas y los
   invoke    scss
   create      app/assets/stylesheets/credit_cards.scss
 ```
-
+#### 1. Generador de Modelos
 Si deseamos crear un modelo, podemos utilizar el comando:
 
 ```ruby
