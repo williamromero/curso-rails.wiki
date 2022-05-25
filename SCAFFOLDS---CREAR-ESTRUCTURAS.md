@@ -1,5 +1,5 @@
 
-### 2. CREAR ESTRUCTURA CON SCAFFOLDS
+### * CREAR ESTRUCTURA CON SCAFFOLDS
 
 Un **scaffold** en Rails es un conjunto completo de modelo, migración de base de datos para el modelo, controlador para manipularlo, vistas para ver y manipular los registros y un conjunto de pruebas para cada uno de los anteriores.
 El generador crea un modelo, las vistas, el controlador, las rutas, los tests y la migración de base de datos (la que crea la tabla).
