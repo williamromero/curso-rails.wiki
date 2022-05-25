@@ -81,7 +81,7 @@ Y automáticamente se generará el **controlador**, las rutas, las pruebas y los
   invoke    scss
   create      app/assets/stylesheets/credit_cards.scss
 ```
-#### 1. Generador de Modelos
+#### 2. Generador de Modelos
 Si deseamos crear un modelo, podemos utilizar el comando:
 
 ```ruby
