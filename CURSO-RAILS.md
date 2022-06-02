@@ -1,6 +1,3 @@
-# CURSO RAILS
-
-
 ### RECURSOS Y REFERENCIAS
 
 <br>
