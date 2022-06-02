@@ -2,7 +2,7 @@
 
 <br>
 
-**RVM & RUBY VERSIONS**
+### RVM & RUBY VERSIONS
 |Topic|Links|
 |--|-----|
 |RVM Ruby Gemsets|<https://rvm.io/gemsets/basics>|
@@ -10,7 +10,7 @@
 |**RUBY**|
 |Ruby Releases|<https://www.ruby-lang.org/en/downloads/releases/>|
 
-**RAILS**
+### RAILS
 |Topic|Links|
 |--|-----|
 |Welcome to Rails|<https://edgeapi.rubyonrails.org/>|
@@ -24,7 +24,7 @@
 |**BACKGROUND JOBS**|
 |Setting up Background Jobs in Ruby on Rails|https://www.youtube.com/watch?v=5Z21WARO7P8|
 
-**MIGRACIONES**
+### MIGRACIONES
 |Topic|Links|
 |--|-----|
 |Generador de Migraciones|<https://mitrev.net/rails/2015/04/19/rails-migration-generator-specifying-precision-and-scale/>|
@@ -40,22 +40,36 @@
 |Improve performance in Ruby on Rails using Includes|<https://youtu.be/Ml2HyPBef-g>|
 |N+1 Problem: Eager Loading with Active Record|https://www.youtube.com/watch?v=wLMRzdOztUY|
 
-**BEST PRACTICES**
+### BEST PRACTICES
 |Topic|Links|
 |--|-----|
 |Fat Model, Skinny Controller|<https://riptutorial.com/ruby-on-rails/example/9609/fat-model--skinny-controller>|
 
-**AUTHENTICATION**
+### AUTHENTICATION
 |Topic|Links|
 |--|-----|
 |The Bcrypt Hashing|<https://manny.codes/understanding-the-bcrypt-hashing-function-and-its-role-in-rails/>|
 
-**GIT TOPICS**
+### GIT TOPICS
 |Topic|Links|
 |--|-----|
 |Delete git branch Locally and Remotely|<https://www.freecodecamp.org/news/how-to-delete-a-git-branch-both-locally-and-remotely/>|
 
-**ANOTHER LINKS**
+### RSPEC
+|Topic|Links|
+|--|-----|
+|Allowing messages - TestDoubles|[Ir a la página](https://relishapp.com/rspec/rspec-mocks/v/3-11/docs/basics/allowing-messages)|
+|How to test Rails logger message expectations|[Ir a la página](https://itecnote.com/tecnote/rspec-how-to-test-rails-logger-message-expectations/)|
+|How to collect, customize, and manage Rails application logs|[Ir a la página](https://www.datadoghq.com/blog/managing-rails-application-logs/)|
+|Rails Logger Spec|[Ir a la página](https://suicidalnoob.wordpress.com/2020/10/01/rails-logger-rspec/)|
+|2 ways to test Rails log messages with RSpec|[Ir a la página](https://everydayrails.com/2020/08/10/rails-log-message-testing-rspec.html)|
+|RSpec - Test Doubles|[Ir a la página](https://www.tutorialspoint.com/rspec/rspec_test_doubles.htm)|
+|RSpec Mocks - Test Doubles|[Ir a la página](https://relishapp.com/rspec/rspec-mocks/v/3-11)|
+|Rails Testing guidelines|[Ir a la página](https://www.mashupgarage.com/playbook/rails/testing.html)|
+
+
+
+### ANOTHER LINKS
 |Topic|Links|
 |-----|-----|
 |Docker & PostgreSQL - postgres y DBeaver|<https://www.youtube.com/watch?v=hVrKX2RtigQ>|
