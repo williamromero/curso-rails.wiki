@@ -1,4 +1,4 @@
-### RECURSOS Y REFERENCIAS
+### Recursos y Referencias
 
 <br>
 
