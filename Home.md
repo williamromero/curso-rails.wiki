@@ -76,3 +76,16 @@
 |-|-|-|-|
 |Docker & PostgreSQL - postgres y DBeaver|[📺](https://www.youtube.com/watch?v=hVrKX2RtigQ)|Desplegar una aplicación de React y Express JS con Docker :: DigitalOcean|[📺](https://www.youtube.com/watch?v=g3IiU6pmruY)
 |Build and Deploy a Modern Full Stack ECommerce React Application with Stripe|[📺](https://www.youtube.com/watch?v=4mOkFXyxfsU)|SecureRandom|[🔗](https://apidock.com/ruby/v2_6_3/Random/Formatter/uuid)|
+
+
+### LINKS
+
+```ruby
+  # https://gist.github.com/thebucknerlife/10090014
+  # https://www.learnhowtoprogram.com/ruby-and-rails/authentication-and-authorization/authentication-with-bcrypt
+  # https://binarapps.com/simple-authentication-with-bcrypt-and-warden/
+  # https://stevepolito.design/blog/rails-authentication-from-scratch/
+  # https://api.rubyonrails.org/classes/ActiveRecord/Attributes/ClassMethods.html
+  # https://api.rubyonrails.org/classes/ActiveRecord/Associations/ClassMethods.html
+  # https://api.rubyonrails.org/v6.1.0/classes/ActiveRecord/QueryMethods.html#method-i-where
+```
